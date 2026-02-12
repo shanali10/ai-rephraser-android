@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <array name="preloaded_fonts" translatable="false">
+        <!--        <item>@font/</item>-->
+        <!--        <item>@font/acme</item>-->
+        <item>@font/acme</item>
+        <item>@font/actor</item>
+        <item>@font/adamina</item>
+        <item>@font/armata</item>
+        <!--        <item>@font/cag</item>-->
+        <item>@font/copse</item>
+        <!--        <item>@font/domine</item>-->
+    </array>
+</resources>

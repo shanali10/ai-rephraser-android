@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "107945217337",
+    "project_id": "ai-rephrase",
+    "storage_bucket": "ai-rephrase.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:107945217337:android:358b7b081b4ff8d57aace8",
+        "android_client_info": {
+          "package_name": "com.unionsai.airephraser"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "107945217337-mgoqnq5idr3u4g3mc1jikpsh7bno0d8g.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBK7xHJ9IGUDGpzai3LVNn5yApfbJcCFT4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "107945217337-mgoqnq5idr3u4g3mc1jikpsh7bno0d8g.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

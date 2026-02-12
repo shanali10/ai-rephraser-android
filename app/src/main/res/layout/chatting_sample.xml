@@ -1,0 +1,215 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_margin="3dp"
+    android:visibility="visible">
+
+    <ImageView
+        android:id="@+id/imageView4"
+        android:layout_width="35dp"
+        android:layout_height="35dp"
+        android:layout_marginTop="15dp"
+        android:layout_marginEnd="10dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:srcCompat="@drawable/man" />
+
+    <TextView
+        android:id="@+id/userInputQstnText"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="80dp"
+        android:layout_marginEnd="5dp"
+        android:background="@drawable/user_input_bg"
+        android:fontFamily="@font/actor"
+        android:paddingLeft="10dp"
+        android:paddingTop="10dp"
+        android:paddingRight="20dp"
+        android:paddingBottom="10dp"
+        android:text="User Input Question"
+        android:textColor="@color/textColor"
+        android:textSize="15.5sp"
+        app:layout_constraintEnd_toStartOf="@+id/imageView4"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="@+id/imageView4" />
+
+    <ImageView
+        android:id="@+id/imageView5"
+        android:layout_width="35dp"
+        android:layout_height="30dp"
+        android:layout_marginStart="10dp"
+        android:layout_marginTop="15dp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/userPromptStop"
+        app:srcCompat="@drawable/chatgpt_logo" />
+
+    <TextView
+        android:id="@+id/aiResponseText"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="5dp"
+        android:layout_marginEnd="80dp"
+        android:background="@drawable/response_bg"
+        android:fontFamily="@font/actor"
+        android:paddingLeft="20dp"
+        android:paddingTop="10dp"
+        android:paddingRight="10dp"
+        android:paddingBottom="10dp"
+        android:text="typing..."
+        android:textColor="@color/textColor"
+        android:textSize="15.5sp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toEndOf="@+id/imageView5"
+        app:layout_constraintTop_toTopOf="@+id/imageView5" />
+
+    <ImageView
+        android:id="@+id/copyResponse"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="20dp"
+        android:layout_marginTop="10dp"
+        app:tint="@color/tintColor"
+        android:visibility="invisible"
+        app:layout_constraintStart_toEndOf="@+id/imageView5"
+        app:layout_constraintTop_toBottomOf="@+id/aiResponseText"
+        app:srcCompat="@drawable/copy_icon" />
+
+    <ImageView
+        android:id="@+id/shareResponse"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="15dp"
+        app:tint="@color/tintColor"
+        android:visibility="invisible"
+        app:layout_constraintBottom_toBottomOf="@+id/copyResponse"
+        app:layout_constraintStart_toEndOf="@+id/copyResponse"
+        app:layout_constraintTop_toTopOf="@+id/copyResponse"
+        app:srcCompat="@drawable/share_icon" />
+
+    <ImageView
+        android:id="@+id/speakResponse"
+        android:layout_width="25dp"
+        android:layout_height="25dp"
+        android:layout_marginStart="15dp"
+        android:visibility="invisible"
+        app:layout_constraintBottom_toBottomOf="@+id/shareResponse"
+        app:layout_constraintStart_toEndOf="@+id/deleteIcon"
+        app:layout_constraintTop_toTopOf="@+id/shareResponse"
+        app:srcCompat="@drawable/sound"
+        app:tint="@color/tintColor" />
+
+    <!--    <com.airbnb.lottie.LottieAnimationView-->
+    <!--        android:id="@+id/loadingDotsAnimation"-->
+    <!--        android:layout_width="80dp"-->
+    <!--        android:layout_height="50dp"-->
+    <!--        android:visibility="invisible"-->
+    <!--        app:layout_constraintBottom_toBottomOf="@+id/imageView5"-->
+    <!--        app:layout_constraintStart_toEndOf="@+id/imageView5"-->
+    <!--        app:layout_constraintTop_toTopOf="@+id/imageView5"-->
+    <!--        app:lottie_autoPlay="true"-->
+    <!--        app:lottie_loop="true"-->
+    <!--        app:lottie_rawRes="@raw/loading_dots_animation" />-->
+
+    <View
+        android:id="@+id/view2"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:layout_marginTop="15dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.5"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/copyResponse" />
+
+    <ImageView
+        android:id="@+id/pauseResponse"
+        android:layout_width="30dp"
+        android:layout_height="30dp"
+        android:layout_marginStart="10dp"
+        android:visibility="invisible"
+        app:layout_constraintBottom_toBottomOf="@+id/speakResponse"
+        app:layout_constraintStart_toEndOf="@+id/speakResponse"
+        app:layout_constraintTop_toTopOf="@+id/speakResponse"
+        app:srcCompat="@drawable/stop_icon"
+        app:tint="@color/tintColor" />
+
+    <com.airbnb.lottie.LottieAnimationView
+        android:id="@+id/loadingDotsAnimation"
+        android:layout_width="80dp"
+        android:layout_height="0dp"
+        android:layout_marginEnd="135dp"
+        android:visibility="gone"
+        app:layout_constraintBottom_toTopOf="@+id/copyResponse"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.402"
+        app:layout_constraintStart_toStartOf="@+id/aiResponseText"
+        app:layout_constraintTop_toTopOf="@+id/aiResponseText"
+        app:layout_constraintVertical_bias="0.651"
+        app:lottie_autoPlay="true"
+        app:lottie_loop="true"
+        app:lottie_rawRes="@raw/loading_dots_animation" />
+
+    <ImageView
+        android:id="@+id/userPromptStop"
+        android:layout_width="30dp"
+        android:layout_height="30dp"
+        android:layout_marginTop="10dp"
+        android:layout_marginEnd="20dp"
+        android:visibility="invisible"
+        app:layout_constraintEnd_toStartOf="@+id/imageView4"
+        app:layout_constraintTop_toBottomOf="@+id/userInputQstnText"
+        app:srcCompat="@drawable/stop_icon"
+        app:tint="@color/tintColor" />
+
+    <ImageView
+        android:id="@+id/userPromptSpeak"
+        android:layout_width="25dp"
+        android:layout_height="25dp"
+        android:layout_marginEnd="15dp"
+        android:visibility="invisible"
+        app:layout_constraintBottom_toBottomOf="@+id/userPromptStop"
+        app:layout_constraintEnd_toStartOf="@+id/userPromptStop"
+        app:layout_constraintTop_toTopOf="@+id/userPromptStop"
+        app:srcCompat="@drawable/sound"
+        app:tint="@color/tintColor" />
+
+    <ImageView
+        android:id="@+id/userPromptShare"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginEnd="15dp"
+        app:tint="@color/tintColor"
+        android:visibility="invisible"
+        app:layout_constraintBottom_toBottomOf="@+id/userPromptSpeak"
+        app:layout_constraintEnd_toStartOf="@+id/userPromptSpeak"
+        app:layout_constraintTop_toTopOf="@+id/userPromptSpeak"
+        app:srcCompat="@drawable/share_icon" />
+
+    <ImageView
+        android:id="@+id/userPromptCopy"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginEnd="15dp"
+        app:tint="@color/tintColor"
+        android:visibility="invisible"
+        app:layout_constraintBottom_toBottomOf="@+id/userPromptShare"
+        app:layout_constraintEnd_toStartOf="@+id/userPromptShare"
+        app:layout_constraintTop_toTopOf="@+id/userPromptShare"
+        app:srcCompat="@drawable/copy_icon" />
+
+    <ImageView
+        android:id="@+id/deleteIcon"
+        android:layout_width="25dp"
+        android:layout_height="25dp"
+        android:layout_marginStart="15dp"
+        app:tint="@color/tintColor"
+        android:visibility="invisible"
+        app:layout_constraintBottom_toBottomOf="@+id/shareResponse"
+        app:layout_constraintStart_toEndOf="@+id/shareResponse"
+        app:layout_constraintTop_toTopOf="@+id/shareResponse"
+        app:srcCompat="@drawable/delete_icon" />
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/mobile_navigation"
+    app:startDestination="@+id/nav_home">
+
+    <fragment
+        android:id="@+id/nav_home"
+        android:name="com.unionsai.airephraser.ui.home.HomeFragment"
+        android:label="@string/menu_home"
+        tools:layout="@layout/fragment_home" />
+
+    <fragment
+        android:id="@+id/nav_privacy"
+        android:name="com.unionsai.airephraser.ui.privacy.PrivacyPolicyFragment"
+        android:label="@string/privacy_policy"
+        tools:layout="@layout/fragment_privacy_policy" />
+
+    <fragment
+        android:id="@+id/nav_rate"
+        android:label="@string/rate_us" />
+
+    <fragment
+        android:id="@+id/nav_share"
+        android:label="@string/share_app" />
+
+    <fragment
+        android:id="@+id/nav_premium"
+        android:name="com.unionsai.airephraser.ui.premium.PremiumFragment"
+        android:label="@string/premium_version"
+        tools:layout="@layout/fragment_premium" />
+
+
+    <fragment
+        android:id="@+id/nav_contact"
+        android:label="@string/contact" />
+</navigation>
